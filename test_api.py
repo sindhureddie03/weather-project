@@ -1,9 +1,12 @@
 import requests
 import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 city = "Hyderabad"
 
-API_KEY = "aed0666b66e144ddb8a92036261306"
+API_KEY = os.getenv("API_KEY")
 
 url = f"http://api.weatherapi.com/v1/current.json?key={API_KEY}&q={city}"
 
